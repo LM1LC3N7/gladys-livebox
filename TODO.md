@@ -35,3 +35,4 @@
 - Per-device internet access schedules (`Scheduler`), as in Home Assistant.
 - Wi-Fi signal strength as a feature of each host device.
 - 2026-12-08 — Logo: permitted; Orange square logo from the header of the Orange Group site https://techinsights.orange.com (orange-logo-small.svg, the same square as orange.com's header); https://www.orange.com/en/legal-matters has a Trademarks paragraph without prohibition; holder read there: Orange Brand Services Limited. No THIRD_PARTY_NOTICES.md in this repo (notice in README, docs/en.md, docs/fr.md).
+- 2026-12-08 — Logo removed: the square logo came from a secondary Orange site; https://www.orange.com/en/legal-matters is unreadable (cookie/bot wall), so no permission can be shown; notice kept (holder Orange Brand Services Limited, read earlier on that page).

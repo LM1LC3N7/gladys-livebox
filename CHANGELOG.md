@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Cover: the Orange logo removed (the Orange brand rules could not be read); the trademark notice stays
+
 ## [0.1.3] - 2026-12-08
 
 ### Changed
