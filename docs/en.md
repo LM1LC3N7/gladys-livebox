@@ -3,7 +3,7 @@
 **Unofficial connector, not affiliated with Orange.** It talks to your Livebox
 on the local network, through the same API the box's administration page
 (http://livebox/) uses: nothing leaves your home. Works with the Livebox 3, 4,
-5, 6 and 7 (Sagemcom / Sercomm firmware). Livebox is a trademark of Orange.
+5, 6 and 7 (Sagemcom / Sercomm firmware). Orange and its logo are trademarks of Orange Brand Services Limited, as is Livebox. This integration is unofficial and is not affiliated with, endorsed or sponsored by Orange.
 
 ## What you get
 

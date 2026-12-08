@@ -54,3 +54,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0.
+
+Orange and its logo are trademarks of Orange Brand Services Limited, as is Livebox. This integration is unofficial and is not affiliated with, endorsed or sponsored by Orange.

@@ -3,7 +3,7 @@
 **Connecteur non officiel, sans lien avec Orange.** Il parle à votre Livebox
 sur le réseau local, via la même API que la page d'administration de la box
 (http://livebox/) : rien ne sort de chez vous. Fonctionne avec les Livebox 3,
-4, 5, 6 et 7 (firmware Sagemcom / Sercomm). Livebox est une marque d'Orange.
+4, 5, 6 et 7 (firmware Sagemcom / Sercomm). Orange et son logo sont des marques d'Orange Brand Services Limited, tout comme Livebox. Cette intégration est non officielle, sans lien avec Orange ni approuvée par Orange.
 
 ## Ce que vous obtenez
 
